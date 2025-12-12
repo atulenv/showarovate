@@ -1,0 +1,8 @@
+Place your Arovate APK file in this folder with the name:
+
+arovate.apk
+
+The full path should be:
+public/arovate.apk
+
+Once you place the APK file here, users will be able to download it from the website by clicking the download buttons.
