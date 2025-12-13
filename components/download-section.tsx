@@ -13,7 +13,7 @@ export function DownloadSection() {
         </p>
         <div className="mt-10">
           <a
-            href="/arovate.apk"
+            href="https://github.com/atulenv/showarovate/releases/download/v1/arovate.apk"
             download
             className="inline-flex items-center gap-3 bg-primary text-primary-foreground px-10 py-5 rounded-2xl font-semibold hover:opacity-90 transition-opacity text-lg"
           >
